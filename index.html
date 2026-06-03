@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Shopping Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">AI Shopping Assistant</div>
+      <a href="#assistant">Try Demo</a>
+    </nav>
+
+    <section class="hero-content">
+      <div>
+        <p class="tag">Portfolio Project • AI + E-Commerce</p>
+        <h1>Personalized Product Recommendation System</h1>
+        <p class="subtitle">
+          A smart shopping assistant that recommends products based on user needs,
+          budget, category and shopping intent.
+        </p>
+        <a href="#assistant" class="button">Get Recommendations</a>
+      </div>
+
+      <div class="hero-card">
+        <span>Recommendation Engine</span>
+        <h2>AI-Based</h2>
+        <p>Built with HTML, CSS and JavaScript</p>
+      </div>
+    </section>
+  </header>
+
+  <main id="assistant" class="container">
+    <section class="panel intro-panel">
+      <h2>Find the best product for your needs</h2>
+      <p>Type what you are looking for, choose a category and set your budget. The system will match your intent with suitable product options.</p>
+    </section>
+
+    <section class="panel form-panel">
+      <form id="recommendationForm">
+        <label>What are you looking for?
+          <input type="text" id="userNeed" placeholder="Example: I need a laptop for university" required />
+        </label>
+
+        <label>Category
+          <select id="category">
+            <option value="all">All Categories</option>
+            <option value="laptop">Laptop</option>
+            <option value="phone">Phone</option>
+            <option value="headphones">Headphones</option>
+            <option value="watch">Smart Watch</option>
+          </select>
+        </label>
+
+        <label>Maximum Budget ($)
+          <input type="number" id="budget" placeholder="Example: 1200" min="100" required />
+        </label>
+
+        <button type="submit">Generate Recommendations</button>
+      </form>
+    </section>
+
+    <section class="summary-grid">
+      <div class="summary-card"><p>Products Analyzed</p><h3 id="productsAnalyzed">0</h3></div>
+      <div class="summary-card"><p>Best Match Score</p><h3 id="bestScore">0%</h3></div>
+      <div class="summary-card"><p>Selected Category</p><h3 id="selectedCategory">-</h3></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title">
+        <h2>Recommended Products</h2>
+        <p id="recommendationText">Enter your shopping need to see personalized results.</p>
+      </div>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section class="panel">
+      <h2>How the recommendation works</h2>
+      <div class="steps">
+        <div><span>01</span><h3>User Intent</h3><p>The app reads the user's shopping need and identifies keywords.</p></div>
+        <div><span>02</span><h3>Product Matching</h3><p>Products are filtered by category, price and relevant features.</p></div>
+        <div><span>03</span><h3>Scoring</h3><p>Each product receives a match score based on the user's request.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Built by Duygu • AI + E-Commerce Portfolio Project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
